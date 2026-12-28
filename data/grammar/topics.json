@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "is-am-are",
+    "title": "Is, Am, Are (Be Verbs)",
+    "titleTamil": "Is, Am, Are (இருத்தல் வினைச்சொற்கள்)",
+    "level": "A1",
+    "formula": "Subject + am / is / are + Noun / Adjective",
+    "englishExplanation": "Use 'am' with I, 'is' with singular subjects (he, she, it), and 'are' with plural subjects and 'you' (we, you, they).",
+    "tamilExplanation": "'I' உடன் 'am', ஒருமை (he, she, it) உடன் 'is', பன்மை மற்றும் 'you' (we, you, they) உடன் 'are' பயன்படுத்தவும். இது ஒருவரின் நிலை, பெயர் அல்லது தன்மையைக் கூறப் பயன்படும்.",
+    "grammarRule": "I → am | He / She / It → is | You / We / They → are",
+    "positiveExamples": [
+      { "english": "I am a software developer.", "tamil": "நான் ஒரு மென்பொருள் உருவாக்குநர்." },
+      { "english": "She is very confident.", "tamil": "அவள் மிகவும் தன்னம்பிக்கை உடையவள்." },
+      { "english": "We are ready to learn.", "tamil": "நாம் கற்றுக்கொள்ளத் தயாராக இருக்கிறோம்." }
+    ],
+    "negativeExamples": [
+      { "english": "I am not tired.", "tamil": "நான் சோர்வாக இல்லை." },
+      { "english": "He is not in the office.", "tamil": "அவர் அலுவலகத்தில் இல்லை." }
+    ],
+    "questionExamples": [
+      { "english": "Are you free now?", "tamil": "இப்போது நீங்கள் ஓய்வாக இருக்கிறீர்களா?" },
+      { "english": "Is this your phone?", "tamil": "இது உங்கள் தொலைபேசியா?" }
+    ],
+    "commonMistakes": [
+      { "wrong": "She are my friend.", "right": "She is my friend.", "tamilExplanation": "She ஒருமை என்பதால் 'is' பயன்படுத்த வேண்டும்." },
+      { "wrong": "I is working.", "right": "I am working.", "tamilExplanation": "I உடன் எப்போதும் 'am' மட்டுமே வரும்." }
+    ],
+    "speakingPrompt": "Introduce yourself in three sentences using I am, My city is, and We are.",
+    "sortOrder": 1,
+    "exercises": [
+      {
+        "type": "fill-blank",
+        "prompt": "She ___ a very polite teacher.",
+        "promptTamil": "அவள் மிகவும் மரியாதையான ஆசிரியை.",
+        "options": ["am", "is", "are"],
+        "acceptedAnswers": ["is"],
+        "tamilExplanation": "She ஒருமை என்பதால் 'is' சரியான பதில்."
+      },
+      {
+        "type": "tamil-to-en",
+        "prompt": "Translate: நான் தயாராக இருக்கிறேன்.",
+        "promptTamil": "நான் தயாராக இருக்கிறேன்.",
+        "options": [],
+        "acceptedAnswers": ["I am ready", "I'm ready"],
+        "tamilExplanation": "I + am + ready = நான் தயாராக இருக்கிறேன்."
+      },
+      {
+        "type": "sentence-order",
+        "prompt": "Arrange the words: ready / are / we / learn / to",
+        "promptTamil": "சொற்களைச் சரியாக அடுக்குங்கள்: நாம் கற்றுக்கொள்ளத் தயாராக இருக்கிறோம்.",
+        "options": ["we", "are", "ready", "to", "learn"],
+        "acceptedAnswers": ["We are ready to learn"],
+        "tamilExplanation": "Subject (We) + are + ready + to learn."
+      }
+    ]
+  },
+  {
+    "slug": "simple-present-tense",
+    "title": "Simple Present Tense",
+    "titleTamil": "சாதாரண நிகழ்காலம் (Simple Present Tense)",
+    "level": "A1",
+    "formula": "Subject + Verb (+ s/es for he, she, it) + Object",
+    "englishExplanation": "Use the simple present tense for daily habits, routines, and general truths. Add -s or -es to the verb when the subject is he, she, or it.",
+    "tamilExplanation": "தினசரி பழக்கங்கள், வழக்கமாகச் செய்யும் செயல்கள் மற்றும் பொதுவான உண்மைகளுக்கு Simple Present Tense பயன்படுகிறது. He, She, It வரும்போது மட்டும் வினைச்சொல்லுடன் -s அல்லது -es சேர்க்க வேண்டும்.",
+    "grammarRule": "I/You/We/They + work | He/She/It + works | Question: Do/Does + Subject + base verb?",
+    "positiveExamples": [
+      { "english": "I eat rice every day.", "tamil": "நான் தினமும் சோறு சாப்பிடுகிறேன்." },
+      { "english": "I drink water in the morning.", "tamil": "நான் காலையில் தண்ணீர் குடிக்கிறேன்." },
+      { "english": "He works at an office.", "tamil": "அவர் ஒரு அலுவலகத்தில் பணியாற்றுகிறார்." }
+    ],
+    "negativeExamples": [
+      { "english": "I do not skip practice.", "tamil": "நான் பயிற்சியைத் தவிர்ப்பதில்லை." },
+      { "english": "She does not like coffee.", "tamil": "அவளுக்குக் காபி பிடிக்காது." }
+    ],
+    "questionExamples": [
+      { "english": "Do you speak English?", "tamil": "நீங்கள் ஆங்கிலம் பேசுவீர்களா?" },
+      { "english": "Does he live in Chennai?", "tamil": "அவர் சென்னையில் வசிக்கிறாரா?" }
+    ],
+    "commonMistakes": [
+      { "wrong": "He work every day.", "right": "He works every day.", "tamilExplanation": "He மூன்றாம் நபர் ஒருமை என்பதால் 'works' வர வேண்டும்." },
+      { "wrong": "She does not likes tea.", "right": "She does not like tea.", "tamilExplanation": "does not பிறகு வினைச்சொல்லின் அடிப்படை வடிவமே ('like') வர வேண்டும்." }
+    ],
+    "speakingPrompt": "Describe three habits in your daily routine using Simple Present Tense.",
+    "sortOrder": 2,
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "He ___ to the office by bus every day.",
+        "promptTamil": "அவர் தினமும் பேருந்தில் அலுவலகத்திற்குச் செல்கிறார்.",
+        "options": ["go", "goes", "going", "went"],
+        "acceptedAnswers": ["goes"],
+        "tamilExplanation": "He உடன் நிகழ்காலத்தில் 'goes' பயன்படுத்த வேண்டும்."
+      },
+      {
+        "type": "tamil-to-en",
+        "prompt": "Translate: எனக்கு உன்னுடைய உதவி தேவை.",
+        "promptTamil": "எனக்கு உன்னுடைய உதவி தேவை.",
+        "options": [],
+        "acceptedAnswers": ["I need your help", "I need help from you"],
+        "tamilExplanation": "I + need + your help = எனக்கு உன்னுடைய உதவி தேவை."
+      },
+      {
+        "type": "error-correction",
+        "prompt": "Correct this sentence: She do not work on Sunday.",
+        "promptTamil": "இந்த வாக்கியத்தைத் திருத்துங்கள்: She do not work on Sunday.",
+        "options": [],
+        "acceptedAnswers": ["She does not work on Sunday", "She doesn't work on Sunday"],
+        "tamilExplanation": "She உடன் 'does not' பயன்படுத்த வேண்டும்; 'do not' தவறு."
+      }
+    ]
+  },
+  {
+    "slug": "simple-past-tense",
+    "title": "Simple Past Tense",
+    "titleTamil": "சாதாரண இறந்தகாலம் (Simple Past Tense)",
+    "level": "A2",
+    "formula": "Subject + Past Verb (V2) + Object",
+    "englishExplanation": "Use the simple past tense for actions finished at a specific time in the past (yesterday, last week, two days ago). With 'did' or 'didn't', always use the base verb.",
+    "tamilExplanation": "நேற்று, கடந்த வாரம் போன்ற முடிந்துபோன செயல்களுக்கு இறந்தகாலம் (Simple Past) பயன்படும். 'did' அல்லது 'didn't' வந்தால் வினைச்சொல்லின் அடிப்படை வடிவத்தை (V1) மட்டுமே பயன்படுத்தவும்.",
+    "grammarRule": "Positive: I went | Negative: I didn't go | Question: Did you go?",
+    "positiveExamples": [
+      { "english": "I went to the office yesterday.", "tamil": "நான் நேற்று அலுவலகத்திற்குச் சென்றேன்." },
+      { "english": "We completed the API release last week.", "tamil": "கடந்த வாரம் API வெளியீட்டை முடித்தோம்." }
+    ],
+    "negativeExamples": [
+      { "english": "I did not attend the call.", "tamil": "நான் அந்த அழைப்பில் கலந்துகொள்ளவில்லை." },
+      { "english": "She didn't buy the book.", "tamil": "அவள் அந்தப் புத்தகத்தை வாங்கவில்லை." }
+    ],
+    "questionExamples": [
+      { "english": "Did you finish your work?", "tamil": "உங்கள் வேலையை முடித்தீர்களா?" },
+      { "english": "What did you do yesterday?", "tamil": "நீங்கள் நேற்று என்ன செய்தீர்கள்?" }
+    ],
+    "commonMistakes": [
+      { "wrong": "I am go to office yesterday.", "right": "I went to the office yesterday.", "tamilExplanation": "'yesterday' கடந்த காலம்; அதனால் 'went' பயன்படுத்தவும்." },
+      { "wrong": "I didn't went there.", "right": "I didn't go there.", "tamilExplanation": "'didn't' பிறகு 'go' மட்டுமே வர வேண்டும்." }
+    ],
+    "speakingPrompt": "Say three things you did yesterday using past tense verbs.",
+    "sortOrder": 3,
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "I ___ to the office yesterday.",
+        "promptTamil": "நான் நேற்று அலுவலகத்திற்குச் சென்றேன்.",
+        "options": ["am go", "go", "went", "gone"],
+        "acceptedAnswers": ["went"],
+        "tamilExplanation": "Yesterday கடந்த காலத்தைக் குறிப்பதால் 'went' சரியானது."
+      },
+      {
+        "type": "error-correction",
+        "prompt": "Fix the error: I didn't went to the meeting.",
+        "promptTamil": "பிழையைத் திருத்துங்கள்: I didn't went to the meeting.",
+        "options": [],
+        "acceptedAnswers": ["I didn't go to the meeting", "I did not go to the meeting"],
+        "tamilExplanation": "didn't பிறகு அடிப்படை வடிவமான 'go' பயன்படுத்தவும்."
+      }
+    ]
+  },
+  {
+    "slug": "present-perfect-tense",
+    "title": "Present Perfect Tense",
+    "titleTamil": "நிகழ்கால நிறைவு (Present Perfect Tense)",
+    "level": "B1",
+    "formula": "Subject + have / has + Past Participle (V3)",
+    "englishExplanation": "Connect the past to the present: use it for recently completed actions, life experiences, or work status updates when the exact time is not stated.",
+    "tamilExplanation": "கடந்த காலத்தில் நடந்த செயல் இப்போது வரை தொடர்பு கொண்டிருக்கும்போது அல்லது சரியான நேரம் சொல்லாமல் அனுபவம்/பணி முடிவைக் கூறும்போது have/has + V3 பயன்படுகிறது.",
+    "grammarRule": "I/You/We/They + have + V3 | He/She/It + has + V3",
+    "positiveExamples": [
+      { "english": "I have completed the login feature.", "tamil": "நான் login அம்சத்தை முடித்துவிட்டேன்." },
+      { "english": "She has resolved the database issue.", "tamil": "அவள் தரவுத்தளப் பிரச்சினையைத் தீர்த்துவிட்டாள்." }
+    ],
+    "negativeExamples": [
+      { "english": "We have not deployed the update yet.", "tamil": "நாங்கள் இன்னும் புதுப்பிப்பை வெளியிடவில்லை." }
+    ],
+    "questionExamples": [
+      { "english": "Have you checked the logs?", "tamil": "நீங்கள் பதிவுகளைப் பார்த்தீர்களா?" }
+    ],
+    "commonMistakes": [
+      { "wrong": "I have finished it yesterday.", "right": "I finished it yesterday.", "tamilExplanation": "'yesterday' போன்ற குறிப்பிட்ட கடந்த காலச் சொல் இருந்தால் Simple Past மட்டுமே பயன்படுத்த வேண்டும்." }
+    ],
+    "speakingPrompt": "Give a quick status update saying one task you have finished and one that is still pending.",
+    "sortOrder": 4,
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "She ___ resolved the bug.",
+        "promptTamil": "அவள் அந்தப் பிழையைத் தீர்த்துவிட்டாள்.",
+        "options": ["have", "has", "did", "is"],
+        "acceptedAnswers": ["has"],
+        "tamilExplanation": "She ஒருமை என்பதால் 'has' + V3 ('resolved') பயன்படுத்த வேண்டும்."
+      }
+    ]
+  },
+  {
+    "slug": "conditionals-overview",
+    "title": "Conditional Sentences (If Clauses)",
+    "titleTamil": "நிபந்தனை வாக்கியங்கள் (If Clauses)",
+    "level": "B1",
+    "formula": "First: If + Present, will + V1 | Second: If + Past, would + V1",
+    "englishExplanation": "Use First Conditional for real future possibilities and Second Conditional for imaginary or unlikely situations.",
+    "tamilExplanation": "எதிர்காலத்தில் நடக்கக்கூடிய உண்மையான வாய்ப்புகளுக்கு First Conditional (If + present, will + verb). கற்பனைச் சூழல்களுக்கு Second Conditional (If + past, would + verb).",
+    "grammarRule": "Real: If I get time, I will study. | Imaginary: If I had more time, I would travel.",
+    "positiveExamples": [
+      { "english": "If I practice daily, I will speak confidently.", "tamil": "நான் தினமும் பயிற்சி செய்தால், நம்பிக்கையுடன் பேசுவேன்." },
+      { "english": "If it rains, we will stay home.", "tamil": "மழை பெய்தால் வீட்டில் இருப்போம்." }
+    ],
+    "negativeExamples": [
+      { "english": "If we don't add indexes, queries will be slow.", "tamil": "நாம் indexes சேர்க்கவில்லை என்றால், தேடல்கள் மெதுவாக இருக்கும்." }
+    ],
+    "questionExamples": [
+      { "english": "What will you do if the deployment fails?", "tamil": "வெளியீடு தோல்வியடைந்தால் நீங்கள் என்ன செய்வீர்கள்?" }
+    ],
+    "commonMistakes": [
+      { "wrong": "If it will rain, I will stay home.", "right": "If it rains, I will stay home.", "tamilExplanation": "'If' பகுதியில் 'will' பயன்படுத்தக் கூடாது." }
+    ],
+    "speakingPrompt": "Complete this aloud: 'If I improve my English, I will...'",
+    "sortOrder": 5,
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "If I get time tonight, I ___ practice speaking.",
+        "promptTamil": "இன்று இரவு நேரம் கிடைத்தால் நான் பேசப் பயிற்சி செய்வேன்.",
+        "options": ["will", "would", "did", "was"],
+        "acceptedAnswers": ["will"],
+        "tamilExplanation": "உண்மையான எதிர்கால நிபந்தனைக்கு 'will' பயன்படுத்த வேண்டும்."
+      }
+    ]
+  },
+  {
+    "slug": "passive-voice",
+    "title": "Passive Voice for Workplace Writing",
+    "titleTamil": "செயப்பாட்டு வினை (Passive Voice)",
+    "level": "B2",
+    "formula": "Subject + be (am/is/are/was/were/has been) + Past Participle (V3)",
+    "englishExplanation": "Use passive voice when the action or result is more important than who performed it, common in reports and engineering updates.",
+    "tamilExplanation": "செயலைச் செய்தவரை விட அந்தச் செயல் அல்லது முடிவு முக்கியமானதாக இருக்கும்போது Passive Voice பயன்படும் (be + V3).",
+    "grammarRule": "The report was sent yesterday. | The issue has been resolved.",
+    "positiveExamples": [
+      { "english": "The report was sent yesterday.", "tamil": "அறிக்கை நேற்று அனுப்பப்பட்டது." },
+      { "english": "The data is stored securely.", "tamil": "தரவு பாதுகாப்பாகச் சேமிக்கப்படுகிறது." }
+    ],
+    "negativeExamples": [
+      { "english": "Passwords are never logged.", "tamil": "கடவுச்சொற்கள் ஒருபோதும் பதிவு செய்யப்படுவதில்லை." }
+    ],
+    "questionExamples": [
+      { "english": "Has the fix been deployed?", "tamil": "அந்தத் திருத்தம் வெளியிடப்பட்டுவிட்டதா?" }
+    ],
+    "commonMistakes": [
+      { "wrong": "The issue has resolved yesterday.", "right": "The issue was resolved yesterday.", "tamilExplanation": "பிரச்சினை தானாகத் தீரவில்லை; தீர்க்கப்பட்டது (was resolved)." }
+    ],
+    "speakingPrompt": "Explain one completed task using passive voice (e.g. 'The API was tested...').",
+    "sortOrder": 6,
+    "exercises": [
+      {
+        "type": "choice",
+        "prompt": "The security patch ___ deployed yesterday.",
+        "promptTamil": "பாதுகாப்புத் திருத்தம் நேற்று வெளியிடப்பட்டது.",
+        "options": ["is", "was", "has", "did"],
+        "acceptedAnswers": ["was"],
+        "tamilExplanation": "நேற்று நடந்த Passive செயலுக்கு 'was' + V3 சரியானது."
+      }
+    ]
+  }
+]

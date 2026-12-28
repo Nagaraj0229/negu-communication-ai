@@ -1,0 +1,109 @@
+[
+  {
+    "slug": "meeting-new-friend",
+    "title": "Meeting a New Friend",
+    "titleTamil": "புதிய நண்பரைச் சந்தித்தல்",
+    "category": "daily",
+    "level": "A1",
+    "situation": "You meet a new neighbor at a coffee shop and want to introduce yourself politely.",
+    "situationTamil": "ஒரு காபி கடையில் புதிய நண்பரைச் சந்தித்து மரியாதையாக அறிமுகப்படுத்திக்கொள்கிறீர்கள்.",
+    "objective": "Greet politely, share your name and city, and ask a friendly follow-up question.",
+    "suggestedVocabulary": ["friendly", "morning", "practice", "city", "nice to meet you"],
+    "starterPrompt": "Hi! I think we live in the same street. My name is Arun. What is your name?",
+    "starterTamil": "வணக்கம்! நாம் ஒரே தெருவில் வசிக்கிறோம் என நினைக்கிறேன். என் பெயர் அருண். உங்கள் பெயர் என்ன?",
+    "sampleResponses": [
+      { "english": "Hi Arun! I am Karthik. Nice to meet you.", "tamil": "வணக்கம் அருண்! நான் கார்த்திக். உங்களைச் சந்தித்ததில் மகிழ்ச்சி." },
+      { "english": "Hello! Yes, I moved here last month. What do you do?", "tamil": "வணக்கம்! ஆமாம், கடந்த மாதம் இங்கு குடிவந்தேன். நீங்கள் என்ன வேலை செய்கிறீர்கள்?" }
+    ],
+    "isProfessional": false
+  },
+  {
+    "slug": "ordering-food",
+    "title": "Ordering Food at a Restaurant",
+    "titleTamil": "உணவகத்தில் உணவு ஆர்டர் செய்தல்",
+    "category": "daily",
+    "level": "A1",
+    "situation": "You are ordering lunch at a casual restaurant and want to ask politely for food and water.",
+    "situationTamil": "ஒரு உணவகத்தில் மரியாதையாக மதிய உணவும் தண்ணீரும் கேட்கிறீர்கள்.",
+    "objective": "Use 'Could I have...' or 'I would like...' to order clearly and ask for the bill.",
+    "suggestedVocabulary": ["water", "price", "menu", "polite", "thank you"],
+    "starterPrompt": "Welcome! Are you ready to order, or do you need a few more minutes?",
+    "starterTamil": "வருக! ஆர்டர் செய்யத் தயாரா, அல்லது இன்னும் சில நிமிடங்கள் வேண்டுமா?",
+    "sampleResponses": [
+      { "english": "I would like a vegetable meal and a glass of water, please.", "tamil": "எனக்கு ஒரு சைவ சாப்பாடும் ஒரு டம்ளர் தண்ணீரும் வேண்டும்." },
+      { "english": "Could you bring the bill when you have a moment, please?", "tamil": "நேரம் கிடைக்கும்போது பில் கொண்டுவர முடியுமா?" }
+    ],
+    "isProfessional": false
+  },
+  {
+    "slug": "daily-standup-meeting",
+    "title": "Daily Stand-up Meeting",
+    "titleTamil": "தினசரி ஸ்டாண்ட்-அப் கூட்டம்",
+    "category": "developer",
+    "level": "B1",
+    "situation": "You are a software developer sharing yesterday's work, today's plan, and blockers in a 2-minute stand-up.",
+    "situationTamil": "தினசரி ஸ்டாண்ட்-அப் கூட்டத்தில் நேற்று செய்தது, இன்று செய்யப் போவது, மற்றும் தடைகளைச் சொல்கிறீர்கள்.",
+    "objective": "Give a clear, structured update using proper past and present tense.",
+    "suggestedVocabulary": ["completed", "pending", "resolve", "blocker", "collaborate"],
+    "starterPrompt": "Good morning! What did you work on yesterday, what is your plan for today, and do you have any blockers?",
+    "starterTamil": "காலை வணக்கம்! நேற்று என்ன செய்தீர்கள், இன்று திட்டம் என்ன, ஏதாவது தடை உள்ளதா?",
+    "sampleResponses": [
+      { "english": "Yesterday I completed the API development, and today I will finish integration testing. No blockers so far.", "tamil": "நேற்று API உருவாக்கத்தை முடித்தேன்; இன்று integration testing முடிப்பேன். தடைகள் இல்லை." },
+      { "english": "I am working on the authentication bug and collaborating with the QA team to verify the fix.", "tamil": "நான் authentication பிழையில் பணியாற்றுகிறேன்; QA குழுவுடன் இணைந்து சரிபார்க்கிறேன்." }
+    ],
+    "isProfessional": true
+  },
+  {
+    "slug": "hr-interview-intro",
+    "title": "HR Interview Self-Introduction",
+    "titleTamil": "HR நேர்காணல் சுய அறிமுகம்",
+    "category": "interview",
+    "level": "B1",
+    "situation": "An HR interviewer asks you to introduce yourself and explain why you want this role.",
+    "situationTamil": "HR நேர்காணலில் உங்களைப் பற்றியும் இந்த வேலையில் சேர விரும்பும் காரணத்தையும் கேட்கிறார்கள்.",
+    "objective": "Summarize your experience, key skills, and career goal in 3–4 confident sentences.",
+    "suggestedVocabulary": ["experience", "confident", "improve", "collaborate", "scalable"],
+    "starterPrompt": "Welcome to the interview! Could you please tell me a little about yourself?",
+    "starterTamil": "நேர்காணலுக்கு வருக! உங்களைப் பற்றிச் சுருக்கமாகச் சொல்ல முடியுமா?",
+    "sampleResponses": [
+      { "english": "I am a backend engineer with over three years of experience building scalable APIs using Node.js and PostgreSQL.", "tamil": "நான் Node.js மற்றும் PostgreSQL கொண்டு விரிவாக்கக்கூடிய API-களை உருவாக்கும் மூன்று ஆண்டுகளுக்கும் மேலான அனுபவமுள்ள பின்தளப் பொறியாளர்." },
+      { "english": "I enjoy collaborating with product teams and continuously improving my technical and communication skills.", "tamil": "தயாரிப்புக் குழுக்களுடன் இணைந்து பணியாற்றுவதும், என் தொழில்நுட்ப மற்றும் தொடர்புத் திறன்களை மேம்படுத்துவதும் எனக்குப் பிடிக்கும்." }
+    ],
+    "isProfessional": true
+  },
+  {
+    "slug": "technical-architecture-discussion",
+    "title": "Explaining Backend Architecture",
+    "titleTamil": "பின்தளக் கட்டமைப்பை விளக்குதல்",
+    "category": "developer",
+    "level": "B2",
+    "situation": "A senior architect asks why you chose a modular monolith and how you handle API bottlenecks.",
+    "situationTamil": "ஒரு மூத்த வடிவமைப்பாளர் நீங்கள் ஏன் modular monolith தேர்வு செய்தீர்கள் எனவும் API வேகத்தடைகளை எப்படிக் கையாள்வீர்கள் எனவும் கேட்கிறார்.",
+    "objective": "Explain trade-offs, scalability, and mitigation steps calmly and clearly.",
+    "suggestedVocabulary": ["scalable", "bottleneck", "trade-off", "pragmatic", "mitigate"],
+    "starterPrompt": "Why did you start with a modular monolith instead of microservices, and how do you handle database bottlenecks?",
+    "starterTamil": "Microservices-க்குப் பதிலாக modular monolith-உடன் ஏன் தொடங்கினீர்கள்? தரவுத்தள வேகத்தடைகளை எப்படிக் கையாள்வீர்கள்?",
+    "sampleResponses": [
+      { "english": "We took a pragmatic approach to reduce early complexity. We isolate modules cleanly so they remain scalable later.", "tamil": "ஆரம்பச் சிக்கலைக் குறைக்க நடைமுறை அணுகுமுறையை எடுத்தோம். பிற்காலத்தில் விரிவாக்க வசதியாக modules-ஐத் தனித்தனியாக வைத்துள்ளோம்." },
+      { "english": "We mitigate query bottlenecks using proper PostgreSQL indexes, pagination, and query profiling.", "tamil": "சரியான PostgreSQL indexes, pagination, மற்றும் profiling மூலம் query வேகத்தடைகளைக் குறைக்கிறோம்." }
+    ],
+    "isProfessional": true
+  },
+  {
+    "slug": "requesting-leave",
+    "title": "Requesting Leave Professionally",
+    "titleTamil": "மரியாதையாக விடுப்புக் கோருதல்",
+    "category": "office",
+    "level": "A2",
+    "situation": "You need to ask your manager for two days of planned leave next week.",
+    "situationTamil": "அடுத்த வாரம் இரண்டு நாட்கள் விடுப்பு எடுக்க மேலாளரிடம் கேட்கிறீர்கள்.",
+    "objective": "State the dates clearly, confirm handoff status, and ask politely for approval.",
+    "suggestedVocabulary": ["schedule", "pending", "deadline", "polite", "follow up"],
+    "starterPrompt": "Hi, you wanted to talk about your schedule next week?",
+    "starterTamil": "வணக்கம், அடுத்த வார கால அட்டவணையைப் பற்றிப் பேச விரும்பினீர்களா?",
+    "sampleResponses": [
+      { "english": "Yes, I would like to request leave on Thursday and Friday for a family event. All my current tasks will be wrapped up before Wednesday.", "tamil": "ஆமாம், குடும்ப நிகழ்வுக்காக வியாழன் மற்றும் வெள்ளி விடுப்புக் கேட்க விரும்புகிறேன். தற்போதைய பணிகளைப் புதன்கிழமைக்குள் முடித்துவிடுவேன்." }
+    ],
+    "isProfessional": true
+  }
+]

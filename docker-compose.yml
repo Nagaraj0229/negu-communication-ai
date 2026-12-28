@@ -1,0 +1,45 @@
+name: negu-english
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: negu-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-negu}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-negu_local_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-negu_english}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - negu_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-negu} -d ${POSTGRES_DB:-negu_english}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: negu-mailpit
+    restart: unless-stopped
+    ports:
+      - "${SMTP_PORT:-1025}:1025"
+      - "${MAILPIT_UI_PORT:-8025}:8025"
+    profiles:
+      - tools
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: negu-ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - negu_ollama_data:/root/.ollama
+    profiles:
+      - ai
+
+volumes:
+  negu_postgres_data:
+  negu_ollama_data:
