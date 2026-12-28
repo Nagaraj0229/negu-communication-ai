@@ -1,0 +1,178 @@
+[
+  {
+    "word": "Scalable",
+    "lemma": "scalable",
+    "partOfSpeech": "adjective",
+    "level": "B2",
+    "tamilMeaning": "அளவிடத்தக்க / விரிவாக்கக்கூடிய",
+    "englishDefinition": "Able to grow and handle more users or work without failing.",
+    "ipa": "/ˈskeɪ.lə.bəl/",
+    "tamilPronunciation": "ஸ்கேலபிள்",
+    "syllables": "scal-a-ble",
+    "stress": "SCA-la-ble",
+    "synonyms": ["expandable", "flexible"],
+    "antonyms": ["rigid", "limited"],
+    "collocations": ["scalable architecture", "scalable API", "scalable system"],
+    "wordForms": { "adjective": "scalable", "noun": "scalability", "verb": "scale" },
+    "categorySlug": "software-development",
+    "difficulty": 4,
+    "examples": [
+      { "english": "We designed a scalable backend using PostgreSQL and clean indexing.", "tamil": "PostgreSQL மற்றும் சரியான indexing பயன்படுத்தி விரிவாக்கக்கூடிய பின்தளத்தை வடிவமைத்தோம்." },
+      { "english": "Start simple and keep the system scalable.", "tamil": "எளிமையாகத் தொடங்கி, அமைப்பை விரிவாக்கக்கூடியதாக வைத்திருங்கள்." }
+    ]
+  },
+  {
+    "word": "Negotiate",
+    "lemma": "negotiate",
+    "partOfSpeech": "verb",
+    "level": "B2",
+    "tamilMeaning": "பேச்சுவார்த்தை நடத்துதல்",
+    "englishDefinition": "To discuss formally in order to reach an agreement.",
+    "ipa": "/nɪˈɡəʊ.ʃi.eɪt/",
+    "tamilPronunciation": "நெகோஷியேட்",
+    "syllables": "ne-go-ti-ate",
+    "stress": "ne-GO-ti-ate",
+    "synonyms": ["discuss", "bargain"],
+    "antonyms": [],
+    "collocations": ["negotiate salary", "negotiate a timeline", "negotiate terms"],
+    "wordForms": { "base": "negotiate", "past": "negotiated", "noun": "negotiation" },
+    "categorySlug": "interviews",
+    "difficulty": 4,
+    "examples": [
+      { "english": "She negotiated the salary politely with data from her impact.", "tamil": "தன் பங்களிப்புத் தரவுகளைக் கொண்டு அவள் மரியாதையாகச் சம்பளப் பேச்சுவார்த்தை நடத்தினாள்." },
+      { "english": "We need to negotiate a realistic delivery date.", "tamil": "நாம் நடைமுறைக்குரிய வெளியீட்டுத் தேதியைப் பேசி முடிவு செய்ய வேண்டும்." }
+    ]
+  },
+  {
+    "word": "Bottleneck",
+    "lemma": "bottleneck",
+    "partOfSpeech": "noun",
+    "level": "B2",
+    "tamilMeaning": "தடை / வேகத்தடை",
+    "englishDefinition": "A point where progress or performance slows down.",
+    "ipa": "/ˈbɒt.əl.nek/",
+    "tamilPronunciation": "பாட்டில்நெக்",
+    "syllables": "bot-tle-neck",
+    "stress": "BOT-tle-neck",
+    "synonyms": ["constraint", "blockage"],
+    "antonyms": [],
+    "collocations": ["performance bottleneck", "remove a bottleneck"],
+    "wordForms": { "singular": "bottleneck", "plural": "bottlenecks" },
+    "categorySlug": "software-development",
+    "difficulty": 4,
+    "examples": [
+      { "english": "The unindexed query was the main bottleneck in the API.", "tamil": "Index இல்லாத query தான் API-இன் முக்கிய வேகத்தடையாக இருந்தது." },
+      { "english": "Caching removed the bottleneck during peak hours.", "tamil": "Caching உச்ச நேரத் தடையை நீக்கியது." }
+    ]
+  },
+  {
+    "word": "Articulate",
+    "lemma": "articulate",
+    "partOfSpeech": "verb",
+    "level": "C1",
+    "tamilMeaning": "தெளிவாகவும் திறமையாகவும் வெளிப்படுத்துதல்",
+    "englishDefinition": "To express thoughts or ideas clearly and effectively in words.",
+    "ipa": "/ɑːˈtɪk.jʊ.leɪt/",
+    "tamilPronunciation": "ஆர்டிகுலேட்",
+    "syllables": "ar-tic-u-late",
+    "stress": "ar-TIC-u-late",
+    "synonyms": ["express", "communicate clearly"],
+    "antonyms": ["mumble"],
+    "collocations": ["articulate an idea", "articulate trade-offs"],
+    "wordForms": { "verb": "articulate", "adjective": "articulate", "noun": "articulation" },
+    "categorySlug": "communication",
+    "difficulty": 5,
+    "examples": [
+      { "english": "In senior interviews, articulate your architecture trade-offs clearly.", "tamil": "மூத்த நிலை நேர்காணல்களில், வடிவமைப்புச் சமரசங்களைத் தெளிவாக வெளிப்படுத்துங்கள்." },
+      { "english": "She articulated the business goal in two sentences.", "tamil": "அவள் வணிக இலக்கை இரண்டு வாக்கியங்களில் தெளிவாக விளக்கினாள்." }
+    ]
+  },
+  {
+    "word": "Pragmatic",
+    "lemma": "pragmatic",
+    "partOfSpeech": "adjective",
+    "level": "C1",
+    "tamilMeaning": "நடைமுறைக்கு ஏற்ற",
+    "englishDefinition": "Dealing with problems in a sensible, practical way rather than purely theoretically.",
+    "ipa": "/præɡˈmæt.ɪk/",
+    "tamilPronunciation": "ப்ராக்மேடிக்",
+    "syllables": "prag-mat-ic",
+    "stress": "prag-MAT-ic",
+    "synonyms": ["practical", "realistic", "sensible"],
+    "antonyms": ["impractical", "idealistic"],
+    "collocations": ["pragmatic approach", "pragmatic decision", "pragmatic solution"],
+    "wordForms": { "adjective": "pragmatic", "adverb": "pragmatically", "noun": "pragmatism" },
+    "categorySlug": "business",
+    "difficulty": 5,
+    "examples": [
+      { "english": "Starting with a modular monolith is a pragmatic engineering decision.", "tamil": "Modular monolith உடன் தொடங்குவது நடைமுறைக்கு ஏற்ற பொறியியல் முடிவு." },
+      { "english": "Let us take a pragmatic approach to meet this release.", "tamil": "இந்த வெளியீட்டை அடைய நடைமுறை அணுகுமுறையைக் கையாள்வோம்." }
+    ]
+  },
+  {
+    "word": "Trade-off",
+    "lemma": "trade-off",
+    "partOfSpeech": "noun",
+    "level": "C1",
+    "tamilMeaning": "சமரசம் / ஒன்றைப் பெற மற்றொன்றை விட்டுக்கொடுத்தல்",
+    "englishDefinition": "A balance achieved between two desirable but opposing features.",
+    "ipa": "/ˈtreɪd.ɒf/",
+    "tamilPronunciation": "ட்ரேட்-ஆஃப்",
+    "syllables": "trade-off",
+    "stress": "TRADE-off",
+    "synonyms": ["compromise", "balance"],
+    "antonyms": [],
+    "collocations": ["clear trade-off", "weigh the trade-offs", "cost trade-off"],
+    "wordForms": { "singular": "trade-off", "plural": "trade-offs" },
+    "categorySlug": "software-development",
+    "difficulty": 4,
+    "examples": [
+      { "english": "There is a trade-off between speed and extra complexity.", "tamil": "வேகத்திற்கும் கூடுதல் சிக்கலுக்கும் இடையே ஒரு சமரசம் உள்ளது." },
+      { "english": "Good architects explain the trade-offs openly.", "tamil": "நல்ல வடிவமைப்பாளர்கள் சமரசங்களை வெளிப்படையாக விளக்குவார்கள்." }
+    ]
+  },
+  {
+    "word": "Mitigate",
+    "lemma": "mitigate",
+    "partOfSpeech": "verb",
+    "level": "C1",
+    "tamilMeaning": "தீவிரத்தைக் குறைத்தல்",
+    "englishDefinition": "To make a risk, problem, or negative effect less severe.",
+    "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+    "tamilPronunciation": "மிட்டிகேட்",
+    "syllables": "mit-i-gate",
+    "stress": "MIT-i-gate",
+    "synonyms": ["reduce", "ease", "minimize"],
+    "antonyms": ["aggravate", "worsen"],
+    "collocations": ["mitigate risk", "mitigate the impact"],
+    "wordForms": { "base": "mitigate", "past": "mitigated", "noun": "mitigation" },
+    "categorySlug": "business",
+    "difficulty": 5,
+    "examples": [
+      { "english": "Rate limiting helps mitigate abuse on public APIs.", "tamil": "Rate limiting பொது API-களில் தவறான பயன்பாட்டைக் குறைக்க உதவுகிறது." },
+      { "english": "We added backups to mitigate data loss risk.", "tamil": "தரவு இழப்பு அபாயத்தைக் குறைக்க காப்புப்பிரதிகளைச் சேர்த்தோம்." }
+    ]
+  },
+  {
+    "word": "Consistent",
+    "lemma": "consistent",
+    "partOfSpeech": "adjective",
+    "level": "B2",
+    "tamilMeaning": "தொடர்ச்சியான / ஒரே மாதிரியான",
+    "englishDefinition": "Always behaving or happening in a similar, reliable way.",
+    "ipa": "/kənˈsɪs.tənt/",
+    "tamilPronunciation": "கன்சிஸ்டென்ட்",
+    "syllables": "con-sis-tent",
+    "stress": "con-SIS-tent",
+    "synonyms": ["steady", "reliable", "regular"],
+    "antonyms": ["inconsistent", "irregular"],
+    "collocations": ["consistent practice", "consistent API design", "be consistent"],
+    "wordForms": { "adjective": "consistent", "adverb": "consistently", "noun": "consistency" },
+    "categorySlug": "personal-development",
+    "difficulty": 3,
+    "examples": [
+      { "english": "Consistent daily practice beats studying once a week.", "tamil": "வாரத்தில் ஒருமுறை படிப்பதை விட தொடர்ச்சியான தினசரி பயிற்சி சிறந்தது." },
+      { "english": "Keep error responses consistent across every endpoint.", "tamil": "அனைத்து endpoint-களிலும் பிழைப் பதில்களை ஒரே மாதிரியாக வைத்திருங்கள்." }
+    ]
+  }
+]

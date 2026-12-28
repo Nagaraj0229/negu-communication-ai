@@ -1,0 +1,22 @@
+{
+  "name": "@negu/learning-engine",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@negu/shared-types": "workspace:*",
+    "ts-fsrs": "5.4.2"
+  },
+  "devDependencies": {
+    "@negu/config": "workspace:*",
+    "typescript": "5.9.3",
+    "vitest": "^3.1.4"
+  }
+}

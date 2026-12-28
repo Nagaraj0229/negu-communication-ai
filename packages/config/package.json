@@ -1,0 +1,10 @@
+{
+  "name": "@negu/config",
+  "version": "0.1.0",
+  "private": true,
+  "files": [
+    "tsconfig.base.json",
+    "tsconfig.nestjs.json",
+    "tsconfig.nextjs.json"
+  ]
+}

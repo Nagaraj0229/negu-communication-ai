@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "a1-greetings-self-intro",
+    "level": "A1",
+    "unitSlug": "a1-foundations",
+    "unitTitle": "Foundations & Everyday Basics",
+    "unitTitleTamil": "அடிப்படைகள் & அன்றாடத் தொடக்கம்",
+    "title": "Greetings & Self-Introduction",
+    "titleTamil": "வணக்கங்களும் சுய அறிமுகமும்",
+    "summary": "Introduce yourself warmly using simple, natural sentences.",
+    "summaryTamil": "எளிய, இயல்பான வாக்கியங்களில் உங்களைத் தன்னம்பிக்கையுடன் அறிமுகப்படுத்துங்கள்.",
+    "estimatedMinutes": 10,
+    "sortOrder": 1,
+    "xpReward": 20,
+    "contents": [
+      {
+        "contentType": "explanation",
+        "heading": "Simple 4-line self-introduction",
+        "bodyEnglish": "Start with a greeting, your name, your city, and what you do or learn.",
+        "bodyTamil": "வணக்கத்துடன் தொடங்கி, உங்கள் பெயர், ஊர், மற்றும் உங்கள் பணி அல்லது படிப்பைக் கூறுங்கள்."
+      },
+      {
+        "contentType": "example",
+        "heading": "Model introduction",
+        "bodyEnglish": "Good morning! My name is Priya. I live in Chennai. I am learning English to speak confidently at work.",
+        "bodyTamil": "காலை வணக்கம்! என் பெயர் பிரியா. நான் சென்னையில் வசிக்கிறேன். அலுவலகத்தில் நம்பிக்கையுடன் பேச ஆங்கிலம் கற்றுக்கொண்டிருக்கிறேன்."
+      },
+      {
+        "contentType": "mistake",
+        "heading": "Common mistake to avoid",
+        "bodyEnglish": "Avoid saying 'Myself Priya'. Instead say 'My name is Priya' or 'I am Priya'.",
+        "bodyTamil": "'Myself Priya' என்று கூறுவதைத் தவிர்க்கவும். அதற்குப் பதிலாக 'My name is Priya' அல்லது 'I am Priya' என்று சொல்லுங்கள்."
+      },
+      {
+        "contentType": "speaking",
+        "heading": "Practice aloud",
+        "bodyEnglish": "Say your name, city, and one thing you like to do every morning.",
+        "bodyTamil": "உங்கள் பெயர், ஊர், மற்றும் தினமும் காலையில் பிடித்த ஒரு செயலைச் சத்தமாகக் கூறுங்கள்."
+      }
+    ]
+  },
+  {
+    "slug": "a1-everyday-questions",
+    "level": "A1",
+    "unitSlug": "a1-foundations",
+    "unitTitle": "Foundations & Everyday Basics",
+    "unitTitleTamil": "அடிப்படைகள் & அன்றாடத் தொடக்கம்",
+    "title": "Asking Basic Questions",
+    "titleTamil": "அடிப்படைக் கேள்விகள் கேட்பது",
+    "summary": "Ask clear everyday questions using What, Where, When, Who, Why, and How.",
+    "summaryTamil": "What, Where, When, Who, Why, How பயன்படுத்தித் தெளிவான கேள்விகள் கேட்கக் கற்றுக்கொள்ளுங்கள்.",
+    "estimatedMinutes": 12,
+    "sortOrder": 2,
+    "xpReward": 20,
+    "contents": [
+      {
+        "contentType": "formula",
+        "heading": "Question word order",
+        "bodyEnglish": "WH-word + do/does/is/are + Subject + Verb?",
+        "bodyTamil": "கேள்விச் சொல் + do/does/is/are + எழுவாய் + வினைச்சொல்?"
+      },
+      {
+        "contentType": "example",
+        "heading": "Useful daily questions",
+        "bodyEnglish": "Where is the bus stop? | What is the price of this book? | How do you say this in English?",
+        "bodyTamil": "பேருந்து நிறுத்தம் எங்கே உள்ளது? | இந்தப் புத்தகத்தின் விலை என்ன? | இதை ஆங்கிலத்தில் எப்படிச் சொல்வது?"
+      },
+      {
+        "contentType": "tip",
+        "heading": "Be polite with strangers",
+        "bodyEnglish": "Begin with 'Excuse me,' before asking a question to someone you do not know.",
+        "bodyTamil": "தெரியாதவர்களிடம் கேள்வி கேட்கும் முன் 'Excuse me,' என்று தொடங்குவது மரியாதையான முறை."
+      }
+    ]
+  },
+  {
+    "slug": "a2-daily-routines-past",
+    "level": "A2",
+    "unitSlug": "a2-everyday-life",
+    "unitTitle": "Routines, Travel & Past Stories",
+    "unitTitleTamil": "தினசரி வாழ்க்கை, பயணம் & இறந்தகாலம்",
+    "title": "Talking About Yesterday & Routines",
+    "titleTamil": "நேற்றைய நிகழ்வுகளும் தினசரி பழக்கங்களும்",
+    "summary": "Switch smoothly between simple present habits and simple past events.",
+    "summaryTamil": "வழக்கமான செயல்களுக்கும் நேற்று நடந்த செயல்களுக்கும் இடையே சரியான காலத்தை (tense) பயன்படுத்துங்கள்.",
+    "estimatedMinutes": 15,
+    "sortOrder": 3,
+    "xpReward": 25,
+    "contents": [
+      {
+        "contentType": "explanation",
+        "heading": "Habit vs. Yesterday",
+        "bodyEnglish": "Use Simple Present for habits ('I go every day') and Simple Past for finished events ('I went yesterday').",
+        "bodyTamil": "வழக்கத்திற்கு 'I go every day' என்றும், முடிந்த செயலுக்கு 'I went yesterday' என்றும் கூறுங்கள்."
+      },
+      {
+        "contentType": "example",
+        "heading": "Everyday contrast",
+        "bodyEnglish": "Usually I take the bus, but yesterday I took the metro because I was running late.",
+        "bodyTamil": "வழக்கமாக நான் பேருந்தில் செல்வேன், ஆனால் நேற்று தாமதமானதால் மெட்ரோ ரயிலில் சென்றேன்."
+      }
+    ]
+  },
+  {
+    "slug": "b1-workplace-updates",
+    "level": "B1",
+    "unitSlug": "b1-workplace-confidence",
+    "unitTitle": "Workplace & Clear Updates",
+    "unitTitleTamil": "பணியிடம் & தெளிவான தகவல்கள்",
+    "title": "Giving Clear Project Updates",
+    "titleTamil": "தெளிவான திட்டப் புதுப்பிப்புகள் வழங்குதல்",
+    "summary": "Share progress, pending work, and blockers concisely in meetings.",
+    "summaryTamil": "கூட்டங்களில் முன்னேற்றம், நிலுவைப் பணிகள், மற்றும் தடைகளைச் சுருக்கமாகத் தெரிவிக்கவும்.",
+    "estimatedMinutes": 15,
+    "sortOrder": 4,
+    "xpReward": 25,
+    "contents": [
+      {
+        "contentType": "formula",
+        "heading": "3-part update framework",
+        "bodyEnglish": "Done (past) → Doing next (present/future) → Blocker or ETA.",
+        "bodyTamil": "முடித்தது (இறந்தகாலம்) → அடுத்து செய்வது (நிகழ்காலம்/எதிர்காலம்) → தடை அல்லது முடியும் நேரம்."
+      },
+      {
+        "contentType": "example",
+        "heading": "Before & After",
+        "bodyEnglish": "Before: Today I completed API and testing pending.\nAfter: I completed the API development today, and testing is still pending.",
+        "bodyTamil": "முன்பு: Today I completed API and testing pending.\nபின்பு: I completed the API development today, and testing is still pending."
+      }
+    ]
+  },
+  {
+    "slug": "b2-technical-interviews",
+    "level": "B2",
+    "unitSlug": "b2-professional-mastery",
+    "unitTitle": "Interviews & Presentations",
+    "unitTitleTamil": "நேர்காணல் & விளக்கவுரைகள்",
+    "title": "Explaining Projects Using STAR",
+    "titleTamil": "STAR முறையில் திட்டங்களை விளக்குதல்",
+    "summary": "Present your software engineering projects clearly in interviews.",
+    "summaryTamil": "நேர்காணல்களில் உங்கள் மென்பொருள் திட்டங்களைத் தெளிவாகவும் நம்பிக்கையுடனும் விளக்கவும்.",
+    "estimatedMinutes": 18,
+    "sortOrder": 5,
+    "xpReward": 30,
+    "contents": [
+      {
+        "contentType": "explanation",
+        "heading": "Situation, Task, Action, Result",
+        "bodyEnglish": "Keep each part to 1–2 crisp sentences. Focus on YOUR specific action and measurable result.",
+        "bodyTamil": "ஒவ்வொரு பகுதியையும் 1–2 தெளிவான வாக்கியங்களில் சுருக்கவும். உங்கள் தனிப்பட்ட செயல் மற்றும் அளவிடக்கூடிய முடிவில் கவனம் செலுத்துங்கள்."
+      },
+      {
+        "contentType": "example",
+        "heading": "Backend example",
+        "bodyEnglish": "Situation: Our search endpoint was slow under load.\nTask: I needed to reduce latency without extra servers.\nAction: I added composite PostgreSQL indexes and pagination.\nResult: Average response time dropped significantly.",
+        "bodyTamil": "சூழல்: தேடல் API மெதுவாக இருந்தது.\nபணி: கூடுதல் சர்வர்கள் இன்றி வேகத்தை உயர்த்த வேண்டியிருந்தது.\nசெயல்: PostgreSQL indexes மற்றும் pagination சேர்த்தேன்.\nமுடிவு: பதில் நேரம் கணிசமாகக் குறைந்தது."
+      }
+    ]
+  },
+  {
+    "slug": "c1-executive-articulation",
+    "level": "C1",
+    "unitSlug": "c1-fluency-leadership",
+    "unitTitle": "Nuance, Strategy & Leadership",
+    "unitTitleTamil": "நுட்பமான ஆங்கிலம் & தலைமைத்துவம்",
+    "title": "Articulating Trade-offs & Risk Mitigation",
+    "titleTamil": "சமரசங்களையும் அபாயக் குறைப்பையும் விளக்குதல்",
+    "summary": "Lead design reviews and stakeholder calls with calm, balanced language.",
+    "summaryTamil": "வடிவமைப்பு மதிப்பாய்வுகளையும் வாடிக்கையாளர் அழைப்புகளையும் அமைதியான, சமநிலையான ஆங்கிலத்தில் வழிநடத்துங்கள்.",
+    "estimatedMinutes": 20,
+    "sortOrder": 6,
+    "xpReward": 35,
+    "contents": [
+      {
+        "contentType": "explanation",
+        "heading": "Balanced engineering tone",
+        "bodyEnglish": "Instead of saying 'That won't work', acknowledge the goal, state the trade-off, and propose a pragmatic alternative.",
+        "bodyTamil": "'அது வேலை செய்யாது' என்று நேரடியாகக் கூறுவதற்குப் பதிலாக, இலக்கை ஏற்று, சமரசத்தை விளக்கி, நடைமுறை மாற்றை முன்மொழியுங்கள்."
+      },
+      {
+        "contentType": "example",
+        "heading": "Client or architect phrasing",
+        "bodyEnglish": "That is a sensible goal. The main trade-off is extra maintenance cost; a pragmatic alternative is starting with a modular monolith.",
+        "bodyTamil": "அது ஒரு நல்ல இலக்கு. முக்கியச் சமரசம் கூடுதல் பராமரிப்புச் செலவு; ஒரு நடைமுறை மாற்று modular monolith-உடன் தொடங்குவதாகும்."
+      }
+    ]
+  }
+]
