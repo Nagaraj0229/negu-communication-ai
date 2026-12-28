@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "placement-assessment",
+    "title": "English Placement Check",
+    "titleTamil": "ஆங்கில நிலை மதிப்பீட்டுத் தேர்வு",
+    "description": "A short 6-question check to suggest your starting CEFR level. Absolute beginners can skip this anytime.",
+    "category": "placement",
+    "level": "A1",
+    "passPercent": 50,
+    "xpReward": 20,
+    "questions": [
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "She ___ my best friend.",
+        "promptTamil": "அவள் என் நெருங்கிய தோழி.",
+        "topicTag": "is-am-are",
+        "acceptedAnswers": ["is"],
+        "explanation": "Use 'is' with singular third-person subjects (he, she, it).",
+        "tamilExplanation": "She ஒருமை என்பதால் 'is' பயன்படுத்த வேண்டும்.",
+        "options": [
+          { "label": "am", "value": "am", "isCorrect": false },
+          { "label": "is", "value": "is", "isCorrect": true },
+          { "label": "are", "value": "are", "isCorrect": false },
+          { "label": "be", "value": "be", "isCorrect": false }
+        ]
+      },
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "He ___ to the office every morning.",
+        "promptTamil": "அவர் தினமும் காலையில் அலுவலகத்திற்குச் செல்கிறார்.",
+        "topicTag": "simple-present-tense",
+        "acceptedAnswers": ["goes"],
+        "explanation": "Third-person singular verbs take -s/-es in simple present.",
+        "tamilExplanation": "He உடன் நிகழ்காலத்தில் 'goes' வர வேண்டும்.",
+        "options": [
+          { "label": "go", "value": "go", "isCorrect": false },
+          { "label": "goes", "value": "goes", "isCorrect": true },
+          { "label": "going", "value": "going", "isCorrect": false },
+          { "label": "went", "value": "went", "isCorrect": false }
+        ]
+      },
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "I ___ to Chennai yesterday.",
+        "promptTamil": "நான் நேற்று சென்னைக்குச் சென்றேன்.",
+        "topicTag": "simple-past-tense",
+        "acceptedAnswers": ["went"],
+        "explanation": "'Yesterday' indicates simple past tense.",
+        "tamilExplanation": "'Yesterday' இறந்தகாலம் என்பதால் 'went' சரியானது.",
+        "options": [
+          { "label": "am go", "value": "am go", "isCorrect": false },
+          { "label": "go", "value": "go", "isCorrect": false },
+          { "label": "went", "value": "went", "isCorrect": true },
+          { "label": "gone", "value": "gone", "isCorrect": false }
+        ]
+      },
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "She ___ already resolved the issue.",
+        "promptTamil": "அவள் ஏற்கனவே அந்தப் பிரச்சினையைத் தீர்த்துவிட்டாள்.",
+        "topicTag": "present-perfect-tense",
+        "acceptedAnswers": ["has"],
+        "explanation": "Present perfect uses 'has' with he/she/it.",
+        "tamilExplanation": "She உடன் Present Perfect-இல் 'has' பயன்படுத்தவும்.",
+        "options": [
+          { "label": "have", "value": "have", "isCorrect": false },
+          { "label": "has", "value": "has", "isCorrect": true },
+          { "label": "did", "value": "did", "isCorrect": false },
+          { "label": "was", "value": "was", "isCorrect": false }
+        ]
+      },
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "If I get time tonight, I ___ practice speaking.",
+        "promptTamil": "இன்று இரவு நேரம் கிடைத்தால், நான் பேசப் பயிற்சி செய்வேன்.",
+        "topicTag": "conditionals-overview",
+        "acceptedAnswers": ["will"],
+        "explanation": "First conditional uses 'If + present, will + verb'.",
+        "tamilExplanation": "உண்மையான எதிர்கால நிபந்தனைக்கு 'will' பயன்படுகிறது.",
+        "options": [
+          { "label": "will", "value": "will", "isCorrect": true },
+          { "label": "would", "value": "would", "isCorrect": false },
+          { "label": "was", "value": "was", "isCorrect": false },
+          { "label": "am", "value": "am", "isCorrect": false }
+        ]
+      },
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "Which phrase best describes a realistic balance between speed and complexity?",
+        "promptTamil": "வேகத்திற்கும் சிக்கலுக்கும் இடையிலான சமநிலையைக் குறிக்கும் சொல் எது?",
+        "topicTag": "professional-vocabulary",
+        "acceptedAnswers": ["trade-off"],
+        "explanation": "'Trade-off' means balancing two desirable but competing qualities.",
+        "tamilExplanation": "'Trade-off' என்பது ஒன்றைப் பெற மற்றொன்றை விட்டுக்கொடுக்கும் சமரசத்தைக் குறிக்கும்.",
+        "options": [
+          { "label": "schedule", "value": "schedule", "isCorrect": false },
+          { "label": "trade-off", "value": "trade-off", "isCorrect": true },
+          { "label": "ticket", "value": "ticket", "isCorrect": false },
+          { "label": "morning", "value": "morning", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "a1-daily-essentials-quiz",
+    "title": "A1 Daily Essentials Quiz",
+    "titleTamil": "A1 அன்றாட அடிப்படைத் தேர்வு",
+    "description": "Test your grasp of basic vocabulary, is/am/are, and simple present tense.",
+    "category": "daily",
+    "level": "A1",
+    "passPercent": 70,
+    "xpReward": 25,
+    "questions": [
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "What is the Tamil meaning of 'Improve'?",
+        "promptTamil": "'Improve' என்ற சொல்லின் தமிழ் அர்த்தம் என்ன?",
+        "topicTag": "vocabulary",
+        "acceptedAnswers": ["மேம்படுத்துதல்"],
+        "explanation": "'Improve' means to make something better.",
+        "tamilExplanation": "Improve = மேம்படுத்துதல்.",
+        "options": [
+          { "label": "மறத்தல்", "value": "மறத்தல்", "isCorrect": false },
+          { "label": "மேம்படுத்துதல்", "value": "மேம்படுத்துதல்", "isCorrect": true },
+          { "label": "தூங்குதல்", "value": "தூங்குதல்", "isCorrect": false },
+          { "label": "ஓடுதல்", "value": "ஓடுதல்", "isCorrect": false }
+        ]
+      },
+      {
+        "type": "TRUE_FALSE",
+        "prompt": "Is this sentence correct? 'He work at an office.'",
+        "promptTamil": "'He work at an office.' என்ற வாக்கியம் சரியா?",
+        "topicTag": "simple-present-tense",
+        "acceptedAnswers": ["false"],
+        "explanation": "It should be 'He works at an office.'",
+        "tamilExplanation": "தவறு. He உடன் 'works' பயன்படுத்த வேண்டும்.",
+        "options": [
+          { "label": "True", "value": "true", "isCorrect": false },
+          { "label": "False", "value": "false", "isCorrect": true }
+        ]
+      },
+      {
+        "type": "TRANSLATION",
+        "prompt": "Translate to English: எனக்கு உன்னுடைய உதவி தேவை.",
+        "promptTamil": "எனக்கு உன்னுடைய உதவி தேவை.",
+        "topicTag": "sentence-formation",
+        "acceptedAnswers": ["I need your help", "I need help from you"],
+        "explanation": "A natural translation is 'I need your help.'",
+        "tamilExplanation": "சரியான மொழிபெயர்ப்பு: 'I need your help.'",
+        "options": []
+      },
+      {
+        "type": "FILL_BLANK",
+        "prompt": "I drink ___ every morning to stay healthy.",
+        "promptTamil": "ஆரோக்கியமாக இருக்க தினமும் காலையில் ___ குடிக்கிறேன்.",
+        "topicTag": "vocabulary",
+        "acceptedAnswers": ["water"],
+        "explanation": "'Water' completes the sentence naturally.",
+        "tamilExplanation": "தண்ணீர் = water.",
+        "options": []
+      },
+      {
+        "type": "GRAMMAR_CORRECTION",
+        "prompt": "Correct this sentence: I am go to office yesterday.",
+        "promptTamil": "திருத்தி எழுதுங்கள்: I am go to office yesterday.",
+        "topicTag": "simple-past-tense",
+        "acceptedAnswers": ["I went to the office yesterday", "I went to office yesterday", "Yesterday I went to the office"],
+        "explanation": "Use past tense 'went' with 'yesterday'.",
+        "tamilExplanation": "நேற்று (yesterday) கடந்த காலம் என்பதால் 'went' பயன்படுத்த வேண்டும்.",
+        "options": []
+      }
+    ]
+  },
+  {
+    "slug": "professional-developer-quiz",
+    "title": "Software Developer Communication Quiz",
+    "titleTamil": "மென்பொருள் பொறியாளர் தகவல் தொடர்புத் தேர்வு",
+    "description": "Practice stand-up updates, code review wording, and technical interview terms.",
+    "category": "professional",
+    "level": "B1",
+    "passPercent": 70,
+    "xpReward": 30,
+    "questions": [
+      {
+        "type": "GRAMMAR_CORRECTION",
+        "prompt": "Make this professional: Today I completed API and testing pending.",
+        "promptTamil": "தொழில்முறை ஆங்கிலத்தில் திருத்துங்கள்.",
+        "topicTag": "professional-writing",
+        "acceptedAnswers": [
+          "I completed the API development today, and testing is still pending",
+          "Today I completed the API and testing is still pending",
+          "Today I completed the API, and testing is pending"
+        ],
+        "explanation": "Add 'the' before API and 'is' before pending.",
+        "tamilExplanation": "API முன் 'the' மற்றும் pending முன் 'is' சேர்த்து முழு வாக்கியமாகக் கூறவும்.",
+        "options": []
+      },
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "What is a polite alternative to 'I am having a doubt'?",
+        "promptTamil": "'I am having a doubt' என்பதற்குப் பதிலாக மரியாதையான சொற்றொடர் எது?",
+        "topicTag": "office-communication",
+        "acceptedAnswers": ["I have a question"],
+        "explanation": "'I have a question' or 'Could you clarify this?' is widely understood globally.",
+        "tamilExplanation": "சர்வதேச அலுவலகப் பேச்சில் 'I have a question' என்பது தெளிவான வடிவம்.",
+        "options": [
+          { "label": "I have a question", "value": "I have a question", "isCorrect": true },
+          { "label": "Give me answer", "value": "Give me answer", "isCorrect": false },
+          { "label": "You explain fast", "value": "You explain fast", "isCorrect": false },
+          { "label": "No understand", "value": "No understand", "isCorrect": false }
+        ]
+      },
+      {
+        "type": "SINGLE_CHOICE",
+        "prompt": "Which word means 'a point where system performance slows down'?",
+        "promptTamil": "அமைப்பின் வேகம் குறையும் இடத்தைக் குறிக்கும் சொல் எது?",
+        "topicTag": "technical-vocabulary",
+        "acceptedAnswers": ["bottleneck"],
+        "explanation": "A 'bottleneck' slows throughput or performance.",
+        "tamilExplanation": "'Bottleneck' என்றால் வேகத்தடை அல்லது தடைப்புள்ளி.",
+        "options": [
+          { "label": "deadline", "value": "deadline", "isCorrect": false },
+          { "label": "bottleneck", "value": "bottleneck", "isCorrect": true },
+          { "label": "schedule", "value": "schedule", "isCorrect": false },
+          { "label": "polite", "value": "polite", "isCorrect": false }
+        ]
+      }
+    ]
+  }
+]
